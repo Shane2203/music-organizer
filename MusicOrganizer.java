@@ -59,4 +59,46 @@ public class MusicOrganizer
             files.remove(index);
         }
     }
-}
+    
+    public void checkIndex(int index){
+        if (!(index >= 0 && index < files.size())){
+        System.out.print("Index out of range, please use values in the range 0-"+(files.size()-1));
+        }
+    }
+     
+    public boolean validIndex(int index){
+        if (!(index >= 0 && index  < files.size ())){
+            return false;
+        }
+        else {
+            return true;
+        }
+    }
+    
+    public void listAllFiles(){
+        int position = 0;
+        for (String filename: files){
+            System.out.println(position + ":" + filename);
+            position= position + 1; 
+            
+        }
+    }
+    
+    public void listWithIndex(){
+        int index = 0;
+        for(String filename: files){
+            System.out.println(index + ":" + filename);
+            index++;
+        }      
+        }
+        
+    public void listMatching(String searchString)
+        {
+            for(String filename: files) {
+                if(filename.contains(searchString)){
+                    //A match.
+                    System.out.println(filename);
+                }
+                }
+            }
+        }
